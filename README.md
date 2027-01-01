@@ -1,6 +1,6 @@
 # energyknights-pdf-parser
 !!!Deprecated!!!!!
-Energy knights doument layout has changed.
+Energy knights document layout has changed.
 
 Load Energy knights variable prices into HA
 
